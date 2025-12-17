@@ -1,0 +1,304 @@
+* {
+  font-family: "Inter", sans-serif;
+}
+
+/* ===============================
+global classes
+===============================
+*/
+
+.brand-logo-part {
+  background: linear-gradient(45deg, #7728fc, #5538f7);
+  width: fit-content;
+  height: 2.8rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 0.7rem;
+  box-shadow: 0px 0px 20px 0.1px gray;
+}
+
+.brand-name-part {
+  line-height: 0.1rem;
+}
+
+.main-font-color {
+  color: #862ffe;
+}
+
+.small-font {
+  font-size: 0.8rem;
+}
+
+.w-80 {
+  width: 80% !important;
+}
+
+.w-fit {
+  width: fit-content;
+}
+
+/* ================================
+navbar
+===============================
+*/
+.second-sec-in-nav {
+  box-sizing: border-box;
+}
+
+button.my-btn1 {
+  background: linear-gradient(45deg, #7728fc, #5538f7) !important;
+  font-size: 15px !important;
+  transition: transform 0.4s !important;
+  display: inline-block !important;
+}
+
+button.my-btn1:hover {
+  transform: translateY(-20%) !important;
+  box-shadow: 0px 5px 10px gray !important;
+}
+
+.photo-part-nav {
+  width: 8%;
+}
+
+.my-nav-icon {
+  cursor: pointer;
+  padding: 15px 30px 15px 15px;
+  border-radius: 1rem;
+}
+
+.my-nav-icon:hover {
+  background-color: rgba(128, 128, 128, 0.137);
+}
+
+/* ========================
+main web - Status Cards
+========================
+*/
+
+.main-app {
+  background-color: #f8fafc;
+}
+
+.total-logo {
+  background: linear-gradient(45deg, #287bff, #1862fd);
+  height: 2.8rem;
+  width: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  border-radius: 0.7rem;
+  box-shadow: 0px 0px 20px 0.1px gray;
+}
+
+.favourites-logo {
+  background: linear-gradient(45deg, #ffaa00, #ff7700);
+  height: 2.8rem;
+  width: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  border-radius: 0.7rem;
+  box-shadow: 0px 0px 20px 0.1px gray;
+}
+
+.emergency-logo {
+  background: linear-gradient(45deg, #fd1c50, #ea001b);
+  height: 2.8rem;
+  width: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  border-radius: 0.7rem;
+  box-shadow: 0px 0px 20px 0.1px gray;
+}
+
+.total-inner {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 1.3rem;
+  line-height: 0.1rem;
+  box-shadow: 0px 0px 10px gray;
+}
+.favourites-inner {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 1.3rem;
+  line-height: 0.1rem;
+  box-shadow: 0px 0px 10px gray;
+}
+.emergency-inner {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 1.3rem;
+  line-height: 0.1rem;
+  box-shadow: 0px 0px 10px gray;
+}
+
+/* ========================
+main web - Search Input & Contact List Area
+========================
+*/
+
+.contact-search-input {
+  /* Ensure the input group has a white background */
+  background-color: white;
+  border-radius: 0.8rem;
+  padding: 0.7rem 1.5rem;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-search-input .form-control {
+  border: none;
+  background-color: transparent; /* Remove background color */
+  padding-left: 1rem;
+}
+
+.contact-search-input .form-control:focus {
+  box-shadow: none !important; /* Remove focus shadow on input itself */
+}
+
+.search-icon {
+  font-size: 1.1rem;
+}
+
+.empty-contacts-card {
+  height: 400px; /* Adjust height as needed */
+  background-color: white;
+  border-radius: 1.3rem;
+  margin-top: 1.5rem;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+}
+
+.empty-icon {
+  font-size: 3.5rem;
+  color: #c4c4c4; /* Gray color for the icon */
+}
+
+/* ========================
+main web - Side Cards
+========================
+*/
+
+.side-card {
+  background-color: white;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 1.3rem !important;
+}
+
+.side-card-logo {
+  height: 2.5rem;
+  width: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.6rem;
+}
+
+.favorites-side-logo {
+  background: linear-gradient(45deg, #ffaa00, #ff7700);
+}
+
+.emergency-side-logo {
+  background: linear-gradient(45deg, #fd1c50, #ea001b);
+}
+
+.favourites-side-card {
+  /* Subtle background coloring based on the logo color for the card */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 170, 0, 0.05),
+    rgba(255, 119, 0, 0.02)
+  );
+  border: 1px solid rgba(255, 170, 0, 0.1);
+}
+
+.emergency-side-card {
+  background: linear-gradient(
+    135deg,
+    rgba(253, 28, 80, 0.05),
+    rgba(234, 0, 27, 0.02)
+  );
+  border: 1px solid rgba(253, 28, 80, 0.1);
+}
+
+.form-control:focus {
+  box-shadow: 0px 0px 5px gray !important;
+}
+
+/* ========================
+Contact Card - Minimal Custom CSS
+========================
+*/
+
+/* Avatar/Initials Styling */
+.contact-avatar-lg {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(45deg, #287bff, #1862fd); /* Gradient Blue */
+  border-radius: 0.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 1.1rem;
+}
+
+/* Custom Action Buttons */
+.action-btn-green {
+  background-color: #d1fae5; /* Light Green */
+  color: #10b981; /* Dark Green */
+}
+
+.action-btn-purple {
+  background-color: #f3e8ff; /* Light Purple */
+  color: #9333ea; /* Dark Purple */
+}
+
+.contact-action-icon {
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.contact-action-icon:hover {
+  color: #495057; /* Darker gray on hover */
+}
+
+.phone-butt {
+  background-color: #fff1f2;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  height: 2.3rem;
+  width: 2.3rem;
+  border-radius: 0.6rem;
+}
+
+
+.the-em-contact .phone-butt{
+  transition: background-color 0.2s;
+}
+
+.the-em-contact:hover {
+  .phone-butt {
+    background-color: #ff2157;
+  }
+  .my-icon1 {
+    color: white !important;
+  }
+}
+.the-fa-contact .phone-butt{
+  transition: background-color 0.2s;
+}
+
+.the-fa-contact:hover {
+  .phone-butt {
+    background-color: #ff2157;
+  }
+  .my-icon1 {
+    color: white !important;
+  }
+}
